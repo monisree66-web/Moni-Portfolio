@@ -1,0 +1,153 @@
+Chatbot App - AI Chatbot
+
+
+New chat
+Ctrl+O
+Create
+Projects
+Personalize
+
+Chats
+
+Create Single File Portfolio Website
+More
+
+New Chat
+More
+
+New Chat
+More
+
+New Chat
+More
+
+New Chat
+More
+
+Python Core Concepts and Task Completion
+More
+
+Python Core Programming and Task Submission
+More
+
+M
+monisree2912
+
+
+
+portfolio-website
+
+
+Run
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A clean, responsive personal portfolio website template.">
+  <title>Portfolio | Your Name</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    body { margin: 0; color: #18221f; background: #f6f7f3; font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 1rem; line-height: 1.6; }
+    a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: .2em; }
+    img { display: block; max-width: 100%; height: auto; }
+    .wrap { width: 100%; max-width: 1100px; margin: 0 auto; padding: 0 1.25rem; }
+    header { padding: 1.25rem 0; border-bottom: 1px solid #dce2dc; }
+    .nav { display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+    .brand { font-weight: 800; letter-spacing: -.03em; text-decoration: none; }
+    nav { display: flex; flex-wrap: wrap; gap: .5rem 1.1rem; }
+    nav a { min-height: 44px; display: inline-flex; align-items: center; font-size: .95rem; text-decoration: none; }
+    .hero { padding: clamp(3rem, 9vw, 7rem) 0 4rem; display: grid; grid-template-columns: 1fr; gap: 2rem; align-items: center; }
+    .eyebrow { color: #507360; font-weight: 700; text-transform: uppercase; letter-spacing: .1em; font-size: .8rem; }
+    h1 { max-width: 13ch; margin: .5rem 0 1rem; font-size: clamp(2.6rem, 8vw, 5rem); line-height: 1.03; letter-spacing: -.06em; }
+    .intro { max-width: 58ch; color: #53615a; font-size: 1.1rem; }
+    .actions { display: flex; flex-wrap: wrap; gap: .8rem; margin-top: 1.5rem; }
+    .button { min-height: 48px; display: inline-flex; align-items: center; justify-content: center; padding: .65rem 1rem; border-radius: 999px; background: #1e4939; color: white; text-decoration: none; font-weight: 700; }
+    .button.secondary { background: transparent; color: #1e4939; border: 1px solid #aebdb3; }
+    .hero-image { overflow: hidden; border-radius: 1.2rem; background: #e0e8e1; }
+    .hero-image img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+    .image-credit { margin: .45rem .2rem 0; color: #68736c; font-size: .75rem; }
+    section.content-section { padding: 3.5rem 0; border-top: 1px solid #dce2dc; }
+    h2 { font-size: clamp(1.8rem, 5vw, 2.7rem); letter-spacing: -.04em; margin: 0 0 1.3rem; }
+    .section-note { color: #58655e; max-width: 60ch; margin-top: -.7rem; }
+    .projects { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 1rem; margin-top: 1.5rem; }
+    .card { min-width: 0; padding: 1.25rem; border: 1px solid #dce2dc; border-radius: 1rem; background: #fff; }
+    .card h3 { margin: 0 0 .45rem; font-size: 1.15rem; }
+    .card p { margin: 0; color: #59665f; }
+    .tag { display: inline-block; margin-top: 1rem; color: #507360; font-size: .85rem; font-weight: 700; }
+    .about-grid { display: grid; grid-template-columns: 1fr; gap: 1rem; }
+    .about-grid p { margin: 0; color: #53615a; }
+    .contact-box { background: #e8eee8; border-radius: 1.2rem; padding: clamp(1.4rem, 5vw, 2.5rem); }
+    .contact-box p { max-width: 55ch; color: #53615a; }
+    footer { padding: 1.5rem 0 2rem; color: #68736c; font-size: .9rem; }
+    @media (min-width: 768px) {
+      .hero { grid-template-columns: 1.05fr .95fr; }
+      .about-grid { grid-template-columns: 1fr 1fr; gap: 2rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#top">YOUR NAME</a>
+      <nav aria-label="Main navigation">
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main id="top" class="wrap">
+    <div class="hero">
+      <div>
+        <div class="eyebrow">Portfolio · [Your field]</div>
+        <h1>Thoughtful work, made with purpose.</h1>
+        <p class="intro">Hi, I’m <strong>[Your Name]</strong> — a [designer / developer / photographer] creating useful, considered experiences. Here’s a selection of work and a little about how I work.</p>
+        <div class="actions">
+          <a class="button" href="#work">Explore my work</a>
+          <a class="button secondary" href="mailto:hello@example.com">Get in touch</a>
+        </div>
+      </div>
+      <div>
+        <div class="hero-image">
+          <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="Bright, plant-filled creative workspace">
+        </div>
+        <p class="image-credit">Workspace photograph via Unsplash.</p>
+      </div>
+    </div>
+
+    <section class="content-section" id="work">
+      <p class="eyebrow">Selected projects</p>
+      <h2>Some things I’ve worked on</h2>
+      <p class="section-note">Replace these sample project cards with your own projects, outcomes, and links.</p>
+      <div class="projects">
+        <article class="card"><h3>[Project One]</h3><p>A brief description of the challenge, your approach, and what you delivered.</p><span class="tag">[Branding · 2026]</span></article>
+        <article class="card"><h3>[Project Two]</h3><p>Share the value of this work and the role you played in bringing it to life.</p><span class="tag">[Web design · 2025]</span></article>
+        <article class="card"><h3>[Project Three]</h3><p>Use a concise summary that helps visitors understand the project at a glance.</p><span class="tag">[Development · 2025]</span></article>
+      </div>
+    </section>
+
+    <section class="content-section" id="about">
+      <p class="eyebrow">A little about me</p>
+      <h2>Good work starts with listening.</h2>
+      <div class="about-grid">
+        <p>I’m a [your role] based in [city/region]. I partner with people and teams to turn complex ideas into clear, useful outcomes. My approach is collaborative, curious, and grounded in the needs of the people who will use the work.</p>
+        <p>When I’m not working, I enjoy [interest or hobby]. I’m currently open to [freelance projects / full-time roles / collaborations]. Add a few specific skills, tools, or values here to make this section your own.</p>
+      </div>
+    </section>
+
+    <section class="content-section" id="contact">
+      <div class="contact-box">
+        <p class="eyebrow">Have a project in mind?</p>
+        <h2>Let’s make something meaningful.</h2>
+        <p>Tell me a little about what you’re working on. I’d love to hear from you.</p>
+        <a class="button" href="mailto:hello@example.com">hello@example.com</a>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap">© 2026 [Your Name] · Built with care</div></footer>
+</body>
+</html>
